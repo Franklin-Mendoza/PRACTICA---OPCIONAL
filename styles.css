@@ -1,0 +1,456 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+}
+body {
+    background-color: #e8dfd6;
+    color: #333;
+}
+
+.top-header {
+    background-color: #6b4a3a;
+    padding: 15px 0;
+    text-align: center;
+}
+.top-header h1 {
+    color: white;
+    font-size: 2.5rem;
+    font-weight: 700;
+    letter-spacing: 5px;
+}
+
+.hero {
+    background-image: url('images/AMBURGUESA.webp');
+    background-size: cover;
+    background-position: center;
+    height: 450px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 0 60px;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.3);
+}
+.hero-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 550px;
+}
+.hero h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    line-height: 1.2;
+}
+.hero p {
+    font-size: 1rem;
+    margin-bottom: 25px;
+    line-height: 1.5;
+}
+.btn {
+    display: inline-block;
+    background-color: #8b4513;
+    color: white;
+    padding: 12px 28px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: all 0.3s;
+    border: none;
+}
+.btn:hover {
+    background-color: #a0522d;
+    transform: translateY(-2px);
+}
+
+.specialization {
+    padding: 70px 50px 50px;
+    text-align: center;
+    background-color: #e8dfd6;
+}
+.specialization h2 {
+    font-size: 2rem;
+    color: #8b7d6b;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+.specialization p {
+    color: #6b5d52;
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.chef-section {
+    background-image: url('images/card-grande.webp');
+    background-size: cover;
+    background-position: center;
+    padding: 60px 60px;
+    position: relative;
+    margin: 50px 50px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.chef-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+.chef-content {
+    position: relative;
+    z-index: 1;
+    color: white;
+    max-width: 600px;
+}
+.chef-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 18px;
+    font-weight: 600;
+}
+.chef-content p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.platos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto 70px;
+    padding: 0 50px;
+}
+.plato-img-card {
+    border-radius: 12px;
+    overflow: hidden;
+    height: 250px;
+}
+.plato-img-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.platos-sugeridos {
+    background-color: #e8dfd6;
+    padding: 70px 50px;
+}
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+.section-title h2 {
+    font-size: 2rem;
+    color: #8b7d6b;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+.section-title p {
+    color: #6b5d52;
+    font-size: 0.95rem;
+}
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.card {
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    overflow: hidden;
+    color: white;
+    transition: transform 0.3s;
+}
+.card:hover {
+    transform: translateY(-5px);
+}
+.card-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 200px;
+}
+.card-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.card-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    width: 10px;
+    height: 10px;
+    background-color: #e8dfd6;
+    border-radius: 50%;
+}
+.card-content {
+    padding: 22px;
+}
+.card h3 {
+    font-size: 1.3rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+.card p {
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: #b0b0b0;
+    margin-bottom: 18px;
+}
+.card .btn {
+    width: 100%;
+    text-align: center;
+    background-color: #8b4513;
+}
+
+.sugerencias {
+    padding: 70px 50px;
+    background-color: #fff;
+}
+.list-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.list-card {
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    padding: 28px;
+    text-align: center;
+    border: 1px solid #e0e0e0;
+}
+.list-card-img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin: 0 auto 18px;
+    display: block;
+}
+.list-card h3 {
+    font-size: 1.3rem;
+    color: #2a2a2a;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+.list-card p {
+    font-size: 0.85rem;
+    color: #666;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+.list-card .btn {
+    width: 100%;
+    text-align: center;
+}
+
+.populares {
+    padding: 70px 50px;
+    background-color: #e8dfd6;
+}
+.popular-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.popular-card {
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    height: 320px;
+    background-color: #8b4513;
+}
+.popular-card:first-child {
+    background-color: #6b4a3a;
+}
+.popular-card:nth-child(2),
+.popular-card:nth-child(3) {
+    background-color: #f5f5f5;
+}
+.popular-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.popular-card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.85), transparent);
+    padding: 25px;
+    color: white;
+}
+.popular-card:nth-child(2) .popular-card-overlay,
+.popular-card:nth-child(3) .popular-card-overlay {
+    background: linear-gradient(to top, rgba(139,69,19,0.9), transparent);
+}
+.popular-card h3 {
+    font-size: 1.4rem;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+.popular-card p {
+    font-size: 0.85rem;
+    line-height: 1.4;
+}
+
+.comentarios {
+    padding: 70px 50px;
+    background-color: #2a2a2a;
+    color: white;
+}
+.comentarios .section-title h2 {
+    color: white;
+}
+.comentarios .section-title p {
+    color: #b0b0b0;
+}
+.comentarios-container {
+    display: flex;
+    gap: 50px;
+    max-width: 1100px;
+    margin: 0 auto;
+    align-items: flex-start;
+}
+.comentarios-left {
+    flex: 1;
+}
+.comentario-item {
+    background-color: #1a1a1a;
+    padding: 22px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+.comentario-item p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 15px;
+    color: #d0d0d0;
+}
+.cliente-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+.cliente-avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background-color: #8b4513;
+}
+.cliente-name {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+.cliente-role {
+    font-size: 0.8rem;
+    color: #888;
+}
+.ver-mas-btn {
+    background-color: #8b4513;
+    color: white;
+    padding: 10px 28px;
+    border-radius: 20px;
+    margin-top: 20px;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+.comentarios-right {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.comentarios-img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 50%;
+    object-fit: cover;
+    aspect-ratio: 1;
+}
+
+.ordena {
+    padding: 70px 50px;
+    background-color: #e8dfd6;
+    text-align: center;
+}
+.ordena h2 {
+    font-size: 2rem;
+    color: #2a2a2a;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+.ordena p {
+    color: #666;
+    margin-bottom: 25px;
+    font-size: 0.95rem;
+}
+.ordena-buttons {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+.btn-outline {
+    background-color: #1a1a1a;
+    color: white;
+}
+.btn-outline:hover {
+    background-color: #333;
+}
+
+@media (max-width: 968px) {
+    .cards-container,
+    .list-cards,
+    .popular-cards {
+        grid-template-columns: 1fr;
+    }
+    .platos-grid {
+        grid-template-columns: 1fr;
+    }
+    .comentarios-container {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero,
+    .chef-section,
+    .specialization,
+    .platos-sugeridos,
+    .sugerencias,
+    .populares,
+    .comentarios,
+    .ordena {
+        padding: 50px 25px;
+    }
+    .platos-grid {
+        padding: 0 25px;
+    }
+    .chef-section {
+        margin: 30px 25px;
+    }
+}
